@@ -1,0 +1,18 @@
+{
+  "name": "偏头痛日历 · REYNO Lab",
+  "short_name": "偏头痛日历",
+  "description": "光敏友好 3D 立体痛点偏头痛日历与神经内科复诊报告引擎",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b0f",
+  "theme_color": "#090b0f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,2711 @@
+{
+  "version": 1,
+  "license": "CC BY-SA 4.0",
+  "attribution": "Z-Anatomy / BodyParts3D (DBCLS)",
+  "sourceParts": 708,
+  "groupCount": 71,
+  "totalVerts": 387179,
+  "totalTris": 791344,
+  "rawBytes": 7071252,
+  "packBytes": 5796743,
+  "groups": [
+    {
+      "id": "skull_tooth_Right",
+      "label": "右侧齿列",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "tooth",
+      "side": "Right",
+      "color": "#ebe6d8",
+      "layerOrder": 2,
+      "partCount": 14,
+      "vertCount": 9633,
+      "triCount": 19364,
+      "min": [
+        -0.3307,
+        -0.9482,
+        0.4143
+      ],
+      "span": [
+        0.3301,
+        0.5766,
+        0.5718
+      ],
+      "center": [
+        -0.1657,
+        -0.6598,
+        0.7001
+      ],
+      "explodeVec": [
+        -0.301,
+        -0.23,
+        0.333
+      ],
+      "posOffset": 0,
+      "posLength": 57798,
+      "idxOffset": 57800,
+      "idxLength": 116184,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_tooth_Left",
+      "label": "左侧齿列",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "tooth",
+      "side": "Left",
+      "color": "#ebe6d8",
+      "layerOrder": 2,
+      "partCount": 14,
+      "vertCount": 9633,
+      "triCount": 19364,
+      "min": [
+        0.0006,
+        -0.9482,
+        0.4143
+      ],
+      "span": [
+        0.3301,
+        0.5766,
+        0.5718
+      ],
+      "center": [
+        0.1657,
+        -0.6598,
+        0.7001
+      ],
+      "explodeVec": [
+        0.301,
+        -0.23,
+        0.333
+      ],
+      "posOffset": 173984,
+      "posLength": 57798,
+      "idxOffset": 231784,
+      "idxLength": 116184,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_occip_Midline",
+      "label": "枕骨与上颈椎",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Midline",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 4,
+      "vertCount": 6805,
+      "triCount": 13671,
+      "min": [
+        -0.6136,
+        -1.0367,
+        -1.0368
+      ],
+      "span": [
+        1.2272,
+        1.6673,
+        1.1921
+      ],
+      "center": [
+        0,
+        -0.2031,
+        -0.4407
+      ],
+      "explodeVec": [
+        0,
+        -0.143,
+        -0.422
+      ],
+      "posOffset": 347968,
+      "posLength": 40830,
+      "idxOffset": 388800,
+      "idxLength": 82026,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_facial_Midline",
+      "label": "中线眼眶/鼻窦面颅骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Midline",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 4,
+      "vertCount": 9021,
+      "triCount": 18280,
+      "min": [
+        -0.56,
+        -1.0526,
+        0.0501
+      ],
+      "span": [
+        1.1199,
+        1.3245,
+        0.8205
+      ],
+      "center": [
+        0,
+        -0.3903,
+        0.4604
+      ],
+      "explodeVec": [
+        0,
+        -0.221,
+        0.355
+      ],
+      "posOffset": 470828,
+      "posLength": 54126,
+      "idxOffset": 524956,
+      "idxLength": 109680,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_mandible_Midline",
+      "label": "下颌骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Midline",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 1,
+      "vertCount": 6840,
+      "triCount": 13786,
+      "min": [
+        -0.5316,
+        -1.0034,
+        0.0455
+      ],
+      "span": [
+        1.0632,
+        0.8474,
+        0.8429
+      ],
+      "center": [
+        0,
+        -0.5797,
+        0.4669
+      ],
+      "explodeVec": [
+        0,
+        -0.266,
+        0.292
+      ],
+      "posOffset": 634636,
+      "posLength": 41040,
+      "idxOffset": 675676,
+      "idxLength": 82716,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_facial_Right",
+      "label": "右侧眼眶/鼻窦面颅骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Right",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 8,
+      "vertCount": 3829,
+      "triCount": 7674,
+      "min": [
+        -0.5139,
+        -0.58,
+        -0.0714
+      ],
+      "span": [
+        0.5161,
+        0.6974,
+        1.1302
+      ],
+      "center": [
+        -0.2559,
+        -0.2313,
+        0.4937
+      ],
+      "explodeVec": [
+        -0.428,
+        -0.131,
+        0.381
+      ],
+      "posOffset": 758392,
+      "posLength": 22974,
+      "idxOffset": 781368,
+      "idxLength": 46044,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_facial_Left",
+      "label": "左侧眼眶/鼻窦面颅骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Left",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 8,
+      "vertCount": 3829,
+      "triCount": 7674,
+      "min": [
+        -0.0022,
+        -0.58,
+        -0.0714
+      ],
+      "span": [
+        0.5161,
+        0.6974,
+        1.1302
+      ],
+      "center": [
+        0.2559,
+        -0.2313,
+        0.4937
+      ],
+      "explodeVec": [
+        0.428,
+        -0.131,
+        0.381
+      ],
+      "posOffset": 827412,
+      "posLength": 22974,
+      "idxOffset": 850388,
+      "idxLength": 46044,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_parietal_Left",
+      "label": "左侧顶骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Left",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 1,
+      "vertCount": 3223,
+      "triCount": 6448,
+      "min": [
+        -0.0764,
+        -0.0424,
+        -1.0067
+      ],
+      "span": [
+        0.8408,
+        1.1903,
+        1.4735
+      ],
+      "center": [
+        0.344,
+        0.5528,
+        -0.27
+      ],
+      "explodeVec": [
+        0.459,
+        0.267,
+        -0.178
+      ],
+      "posOffset": 896432,
+      "posLength": 19338,
+      "idxOffset": 915772,
+      "idxLength": 38688,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_temporal_Left",
+      "label": "左侧颞骨与颧骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Left",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 2,
+      "vertCount": 6753,
+      "triCount": 13584,
+      "min": [
+        0.0993,
+        -0.4628,
+        -0.5036
+      ],
+      "span": [
+        0.6459,
+        0.7647,
+        1.2682
+      ],
+      "center": [
+        0.4222,
+        -0.0805,
+        0.1304
+      ],
+      "explodeVec": [
+        0.683,
+        -0.061,
+        0.135
+      ],
+      "posOffset": 954460,
+      "posLength": 40518,
+      "idxOffset": 994980,
+      "idxLength": 81504,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_parietal_Right",
+      "label": "右侧顶骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Right",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 1,
+      "vertCount": 3150,
+      "triCount": 6310,
+      "min": [
+        -0.7655,
+        -0.041,
+        -1.0052
+      ],
+      "span": [
+        0.8233,
+        1.1899,
+        1.4341
+      ],
+      "center": [
+        -0.3538,
+        0.5539,
+        -0.2882
+      ],
+      "explodeVec": [
+        -0.462,
+        0.263,
+        -0.187
+      ],
+      "posOffset": 1076484,
+      "posLength": 18900,
+      "idxOffset": 1095384,
+      "idxLength": 37860,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_frontal_Midline",
+      "label": "额骨与眉弓骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Midline",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 1,
+      "vertCount": 3678,
+      "triCount": 7336,
+      "min": [
+        -0.6296,
+        -0.0123,
+        0.2123
+      ],
+      "span": [
+        1.2593,
+        1.0966,
+        0.711
+      ],
+      "center": [
+        0,
+        0.536,
+        0.5678
+      ],
+      "explodeVec": [
+        0,
+        0.234,
+        0.338
+      ],
+      "posOffset": 1133244,
+      "posLength": 22068,
+      "idxOffset": 1155312,
+      "idxLength": 44016,
+      "indexBytes": 2
+    },
+    {
+      "id": "skull_temporal_Right",
+      "label": "右侧颞骨与颧骨",
+      "system": "skull",
+      "systemLabel": "颅骨与牙齿",
+      "tissue": "bone",
+      "side": "Right",
+      "color": "#ddd2b9",
+      "layerOrder": 2,
+      "partCount": 2,
+      "vertCount": 6753,
+      "triCount": 13584,
+      "min": [
+        -0.7452,
+        -0.4628,
+        -0.5036
+      ],
+      "span": [
+        0.6459,
+        0.7647,
+        1.2682
+      ],
+      "center": [
+        -0.4222,
+        -0.0805,
+        0.1304
+      ],
+      "explodeVec": [
+        -0.683,
+        -0.061,
+        0.135
+      ],
+      "posOffset": 1199328,
+      "posLength": 40518,
+      "idxOffset": 1239848,
+      "idxLength": 81504,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_face_Right",
+      "label": "右侧面部与咀嚼肌群",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Right",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 44,
+      "vertCount": 22005,
+      "triCount": 44150,
+      "min": [
+        -0.8274,
+        -1.1565,
+        -0.7129
+      ],
+      "span": [
+        0.827,
+        2.0198,
+        1.7697
+      ],
+      "center": [
+        -0.4139,
+        -0.1466,
+        0.1719
+      ],
+      "explodeVec": [
+        -1.105,
+        -0.18,
+        0.287
+      ],
+      "posOffset": 1321352,
+      "posLength": 132030,
+      "idxOffset": 1453384,
+      "idxLength": 264900,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_face_Left",
+      "label": "左侧面部与咀嚼肌群",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Left",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 44,
+      "vertCount": 22005,
+      "triCount": 44150,
+      "min": [
+        0.0004,
+        -1.1565,
+        -0.7129
+      ],
+      "span": [
+        0.827,
+        2.0198,
+        1.7697
+      ],
+      "center": [
+        0.4139,
+        -0.1466,
+        0.1719
+      ],
+      "explodeVec": [
+        1.105,
+        -0.18,
+        0.287
+      ],
+      "posOffset": 1718284,
+      "posLength": 132030,
+      "idxOffset": 1850316,
+      "idxLength": 264900,
+      "indexBytes": 2
+    },
+    {
+      "id": "membrane_Right",
+      "label": "右侧硬脑膜与支持膜",
+      "system": "membrane",
+      "systemLabel": "脑膜与支持组织",
+      "tissue": "membrane",
+      "side": "Right",
+      "color": "#95bcb5",
+      "layerOrder": 3,
+      "partCount": 3,
+      "vertCount": 8886,
+      "triCount": 19081,
+      "min": [
+        -0.6878,
+        -0.0994,
+        -1.0555
+      ],
+      "span": [
+        0.6933,
+        1.2695,
+        1.9389
+      ],
+      "center": [
+        -0.3411,
+        0.5353,
+        -0.086
+      ],
+      "explodeVec": [
+        -0.349,
+        0.207,
+        -0.045
+      ],
+      "posOffset": 2115216,
+      "posLength": 53316,
+      "idxOffset": 2168532,
+      "idxLength": 114486,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_frontal_Left",
+      "label": "左侧额肌与眉间肌",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Left",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 3,
+      "vertCount": 3126,
+      "triCount": 6260,
+      "min": [
+        0.0004,
+        -0.0004,
+        0.4657
+      ],
+      "span": [
+        0.6014,
+        0.8286,
+        0.4823
+      ],
+      "center": [
+        0.3011,
+        0.4139,
+        0.7069
+      ],
+      "explodeVec": [
+        0.657,
+        0.274,
+        0.638
+      ],
+      "posOffset": 2283020,
+      "posLength": 18756,
+      "idxOffset": 2301776,
+      "idxLength": 37560,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_occip_neck_Left",
+      "label": "左侧后枕与颈部肌群",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Left",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 1,
+      "vertCount": 1173,
+      "triCount": 2352,
+      "min": [
+        0.1528,
+        -0.089,
+        -1.0505
+      ],
+      "span": [
+        0.4794,
+        0.34,
+        0.4792
+      ],
+      "center": [
+        0.3925,
+        0.081,
+        -0.8109
+      ],
+      "explodeVec": [
+        0.732,
+        0.052,
+        -0.706
+      ],
+      "posOffset": 2339336,
+      "posLength": 7038,
+      "idxOffset": 2346376,
+      "idxLength": 14112,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_occip_neck_Right",
+      "label": "右侧后枕与颈部肌群",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Right",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 1,
+      "vertCount": 1173,
+      "triCount": 2352,
+      "min": [
+        -0.6322,
+        -0.089,
+        -1.0505
+      ],
+      "span": [
+        0.4794,
+        0.34,
+        0.4792
+      ],
+      "center": [
+        -0.3925,
+        0.081,
+        -0.8109
+      ],
+      "explodeVec": [
+        -0.732,
+        0.052,
+        -0.706
+      ],
+      "posOffset": 2360488,
+      "posLength": 7038,
+      "idxOffset": 2367528,
+      "idxLength": 14112,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_frontal_Right",
+      "label": "右侧额肌与眉间肌",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Right",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 3,
+      "vertCount": 3126,
+      "triCount": 6260,
+      "min": [
+        -0.6018,
+        -0.0004,
+        0.4657
+      ],
+      "span": [
+        0.6014,
+        0.8286,
+        0.4823
+      ],
+      "center": [
+        -0.3011,
+        0.4139,
+        0.7069
+      ],
+      "explodeVec": [
+        -0.657,
+        0.274,
+        0.638
+      ],
+      "posOffset": 2381640,
+      "posLength": 18756,
+      "idxOffset": 2400396,
+      "idxLength": 37560,
+      "indexBytes": 2
+    },
+    {
+      "id": "membrane_Left",
+      "label": "左侧硬脑膜与支持膜",
+      "system": "membrane",
+      "systemLabel": "脑膜与支持组织",
+      "tissue": "membrane",
+      "side": "Left",
+      "color": "#95bcb5",
+      "layerOrder": 3,
+      "partCount": 3,
+      "vertCount": 8886,
+      "triCount": 19081,
+      "min": [
+        -0.0055,
+        -0.0994,
+        -1.0555
+      ],
+      "span": [
+        0.6933,
+        1.2695,
+        1.9389
+      ],
+      "center": [
+        0.3411,
+        0.5353,
+        -0.086
+      ],
+      "explodeVec": [
+        0.349,
+        0.207,
+        -0.045
+      ],
+      "posOffset": 2437956,
+      "posLength": 53316,
+      "idxOffset": 2491272,
+      "idxLength": 114486,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_orbit_Right",
+      "label": "右侧眼轮匝肌（眼周）",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Right",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 2,
+      "vertCount": 1562,
+      "triCount": 3126,
+      "min": [
+        -0.5491,
+        -0.2716,
+        0.5981
+      ],
+      "span": [
+        0.4556,
+        0.5116,
+        0.3227
+      ],
+      "center": [
+        -0.3213,
+        -0.0158,
+        0.7594
+      ],
+      "explodeVec": [
+        -0.695,
+        -0.011,
+        0.725
+      ],
+      "posOffset": 2605760,
+      "posLength": 9372,
+      "idxOffset": 2615132,
+      "idxLength": 18756,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_orbit_Left",
+      "label": "左侧眼轮匝肌（眼周）",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Left",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 2,
+      "vertCount": 1562,
+      "triCount": 3126,
+      "min": [
+        0.0935,
+        -0.2716,
+        0.5981
+      ],
+      "span": [
+        0.4556,
+        0.5116,
+        0.3227
+      ],
+      "center": [
+        0.3213,
+        -0.0158,
+        0.7594
+      ],
+      "explodeVec": [
+        0.695,
+        -0.011,
+        0.725
+      ],
+      "posOffset": 2633888,
+      "posLength": 9372,
+      "idxOffset": 2643260,
+      "idxLength": 18756,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_temple_Left",
+      "label": "左侧颞肌（太阳穴）",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Left",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 1,
+      "vertCount": 4838,
+      "triCount": 9692,
+      "min": [
+        0.3886,
+        -0.4917,
+        -0.4916
+      ],
+      "span": [
+        0.4021,
+        1.1933,
+        1.1707
+      ],
+      "center": [
+        0.5896,
+        0.1049,
+        0.0937
+      ],
+      "explodeVec": [
+        1.185,
+        0.1,
+        0.122
+      ],
+      "posOffset": 2662016,
+      "posLength": 29028,
+      "idxOffset": 2691044,
+      "idxLength": 58152,
+      "indexBytes": 2
+    },
+    {
+      "id": "muscle_temple_Right",
+      "label": "右侧颞肌（太阳穴）",
+      "system": "muscle",
+      "systemLabel": "面部与头皮肌肉",
+      "tissue": "muscle",
+      "side": "Right",
+      "color": "#bd6b60",
+      "layerOrder": 1,
+      "partCount": 1,
+      "vertCount": 4838,
+      "triCount": 9692,
+      "min": [
+        -0.7906,
+        -0.4917,
+        -0.4916
+      ],
+      "span": [
+        0.4021,
+        1.1933,
+        1.1707
+      ],
+      "center": [
+        -0.5896,
+        0.1049,
+        0.0937
+      ],
+      "explodeVec": [
+        -1.185,
+        0.1,
+        0.122
+      ],
+      "posOffset": 2749196,
+      "posLength": 29028,
+      "idxOffset": 2778224,
+      "idxLength": 58152,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_deep_Deep_Left",
+      "label": "左侧颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "deep",
+      "side": "Left",
+      "color": "#a1c5bf",
+      "layerOrder": 5,
+      "partCount": 13,
+      "vertCount": 4656,
+      "triCount": 9412,
+      "min": [
+        0.0004,
+        0.1075,
+        -0.2748
+      ],
+      "span": [
+        0.3506,
+        0.4538,
+        0.656
+      ],
+      "center": [
+        0.1757,
+        0.3344,
+        0.0532
+      ],
+      "explodeVec": [
+        0.101,
+        0.067,
+        0.015
+      ],
+      "posOffset": 2836376,
+      "posLength": 27936,
+      "idxOffset": 2864312,
+      "idxLength": 56472,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_deep_Deep_Right",
+      "label": "右侧颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "deep",
+      "side": "Right",
+      "color": "#a1c5bf",
+      "layerOrder": 5,
+      "partCount": 13,
+      "vertCount": 4646,
+      "triCount": 9390,
+      "min": [
+        -0.351,
+        0.1075,
+        -0.2748
+      ],
+      "span": [
+        0.3506,
+        0.4538,
+        0.656
+      ],
+      "center": [
+        -0.1757,
+        0.3344,
+        0.0532
+      ],
+      "explodeVec": [
+        -0.101,
+        0.067,
+        0.015
+      ],
+      "posOffset": 2920784,
+      "posLength": 27876,
+      "idxOffset": 2948660,
+      "idxLength": 56340,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Occipital_lobeg_Left",
+      "label": "左侧大脑枕叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Left",
+      "color": "#8aaea9",
+      "layerOrder": 5,
+      "partCount": 9,
+      "vertCount": 3956,
+      "triCount": 7907,
+      "min": [
+        0.0001,
+        -0.046,
+        -0.9931
+      ],
+      "span": [
+        0.5657,
+        0.712,
+        0.6555
+      ],
+      "center": [
+        0.283,
+        0.31,
+        -0.6654
+      ],
+      "explodeVec": [
+        0.089,
+        0.03,
+        -0.089
+      ],
+      "posOffset": 3005000,
+      "posLength": 23736,
+      "idxOffset": 3028736,
+      "idxLength": 47442,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Occipital_lobeg_Right",
+      "label": "右侧大脑枕叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Right",
+      "color": "#8aaea9",
+      "layerOrder": 5,
+      "partCount": 9,
+      "vertCount": 3956,
+      "triCount": 7907,
+      "min": [
+        -0.5658,
+        -0.046,
+        -0.9931
+      ],
+      "span": [
+        0.5657,
+        0.712,
+        0.6555
+      ],
+      "center": [
+        -0.283,
+        0.31,
+        -0.6654
+      ],
+      "explodeVec": [
+        -0.089,
+        0.03,
+        -0.089
+      ],
+      "posOffset": 3076180,
+      "posLength": 23736,
+      "idxOffset": 3099916,
+      "idxLength": 47442,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_white_Deep_Right",
+      "label": "右侧颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "white",
+      "side": "Right",
+      "color": "#d0c4b0",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 18828,
+      "triCount": 41208,
+      "min": [
+        -0.6656,
+        -0.0705,
+        -0.9707
+      ],
+      "span": [
+        0.6474,
+        1.1208,
+        1.7991
+      ],
+      "center": [
+        -0.3419,
+        0.4899,
+        -0.0711
+      ],
+      "explodeVec": [
+        -0.113,
+        0.063,
+        -0.012
+      ],
+      "posOffset": 3147360,
+      "posLength": 112968,
+      "idxOffset": 3260328,
+      "idxLength": 247248,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Frontal_lobeg_Left",
+      "label": "左侧大脑额叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Left",
+      "color": "#d5a497",
+      "layerOrder": 5,
+      "partCount": 21,
+      "vertCount": 9301,
+      "triCount": 18546,
+      "min": [
+        0.0005,
+        0.1372,
+        -0.5042
+      ],
+      "span": [
+        0.6178,
+        0.9518,
+        1.3704
+      ],
+      "center": [
+        0.3095,
+        0.6131,
+        0.1811
+      ],
+      "explodeVec": [
+        0.098,
+        0.066,
+        0.027
+      ],
+      "posOffset": 3507576,
+      "posLength": 55806,
+      "idxOffset": 3563384,
+      "idxLength": 111276,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Frontal_lobeg_Right",
+      "label": "右侧大脑额叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Right",
+      "color": "#d5a497",
+      "layerOrder": 5,
+      "partCount": 21,
+      "vertCount": 9301,
+      "triCount": 18546,
+      "min": [
+        -0.6184,
+        0.1372,
+        -0.5042
+      ],
+      "span": [
+        0.6178,
+        0.9518,
+        1.3704
+      ],
+      "center": [
+        -0.3095,
+        0.6131,
+        0.1811
+      ],
+      "explodeVec": [
+        -0.098,
+        0.066,
+        0.027
+      ],
+      "posOffset": 3674660,
+      "posLength": 55806,
+      "idxOffset": 3730468,
+      "idxLength": 111276,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_white_Deep_Left",
+      "label": "左侧颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "white",
+      "side": "Left",
+      "color": "#d0c4b0",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 18827,
+      "triCount": 41206,
+      "min": [
+        0.0182,
+        -0.0705,
+        -0.9707
+      ],
+      "span": [
+        0.6474,
+        1.1208,
+        1.7991
+      ],
+      "center": [
+        0.3419,
+        0.4899,
+        -0.0711
+      ],
+      "explodeVec": [
+        0.113,
+        0.063,
+        -0.012
+      ],
+      "posOffset": 3841744,
+      "posLength": 112962,
+      "idxOffset": 3954708,
+      "idxLength": 247236,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_deep_Deep_Midline",
+      "label": "中线颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "deep",
+      "side": "Midline",
+      "color": "#a1c5bf",
+      "layerOrder": 5,
+      "partCount": 7,
+      "vertCount": 4391,
+      "triCount": 9969,
+      "min": [
+        -0.2571,
+        0.1099,
+        -0.462
+      ],
+      "span": [
+        0.5143,
+        0.5096,
+        0.9133
+      ],
+      "center": [
+        0,
+        0.3647,
+        -0.0054
+      ],
+      "explodeVec": [
+        0,
+        0.077,
+        -0.002
+      ],
+      "posOffset": 4201944,
+      "posLength": 26346,
+      "idxOffset": 4228292,
+      "idxLength": 59814,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_csf_Deep_Left",
+      "label": "左侧颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "csf",
+      "side": "Left",
+      "color": "#60b8d2",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 1451,
+      "triCount": 2898,
+      "min": [
+        0.0024,
+        0.0932,
+        -0.6784
+      ],
+      "span": [
+        0.3845,
+        0.4853,
+        1.0902
+      ],
+      "center": [
+        0.1946,
+        0.3359,
+        -0.1333
+      ],
+      "explodeVec": [
+        0.102,
+        0.063,
+        -0.034
+      ],
+      "posOffset": 4288108,
+      "posLength": 8706,
+      "idxOffset": 4296816,
+      "idxLength": 17388,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Temporal_lobeg_Right",
+      "label": "右侧大脑颞叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Right",
+      "color": "#bd9290",
+      "layerOrder": 5,
+      "partCount": 11,
+      "vertCount": 5047,
+      "triCount": 10012,
+      "min": [
+        -0.7088,
+        -0.1237,
+        -0.814
+      ],
+      "span": [
+        0.5919,
+        0.7641,
+        1.2234
+      ],
+      "center": [
+        -0.4129,
+        0.2583,
+        -0.2023
+      ],
+      "explodeVec": [
+        -0.137,
+        0.038,
+        -0.04
+      ],
+      "posOffset": 4314204,
+      "posLength": 30282,
+      "idxOffset": 4344488,
+      "idxLength": 60072,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Temporal_lobeg_Left",
+      "label": "左侧大脑颞叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Left",
+      "color": "#bd9290",
+      "layerOrder": 5,
+      "partCount": 11,
+      "vertCount": 5047,
+      "triCount": 10012,
+      "min": [
+        0.117,
+        -0.1237,
+        -0.814
+      ],
+      "span": [
+        0.5919,
+        0.7641,
+        1.2234
+      ],
+      "center": [
+        0.4129,
+        0.2583,
+        -0.2023
+      ],
+      "explodeVec": [
+        0.137,
+        0.038,
+        -0.04
+      ],
+      "posOffset": 4404560,
+      "posLength": 30282,
+      "idxOffset": 4434844,
+      "idxLength": 60072,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Limbic_lobeg_Right",
+      "label": "右侧边缘叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Right",
+      "color": "#cab184",
+      "layerOrder": 5,
+      "partCount": 5,
+      "vertCount": 1303,
+      "triCount": 2588,
+      "min": [
+        -0.2127,
+        0.1916,
+        -0.5308
+      ],
+      "span": [
+        0.2127,
+        0.7506,
+        0.9225
+      ],
+      "center": [
+        -0.1064,
+        0.5669,
+        -0.0696
+      ],
+      "explodeVec": [
+        -0.07,
+        0.075,
+        -0.013
+      ],
+      "posOffset": 4494916,
+      "posLength": 7818,
+      "idxOffset": 4502736,
+      "idxLength": 15528,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Limbic_lobeg_Left",
+      "label": "左侧边缘叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Left",
+      "color": "#cab184",
+      "layerOrder": 5,
+      "partCount": 5,
+      "vertCount": 1303,
+      "triCount": 2588,
+      "min": [
+        0.0001,
+        0.1916,
+        -0.5308
+      ],
+      "span": [
+        0.2127,
+        0.7506,
+        0.9225
+      ],
+      "center": [
+        0.1064,
+        0.5669,
+        -0.0696
+      ],
+      "explodeVec": [
+        0.07,
+        0.075,
+        -0.013
+      ],
+      "posOffset": 4518264,
+      "posLength": 7818,
+      "idxOffset": 4526084,
+      "idxLength": 15528,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_deep_Limbic_lobeg_Left",
+      "label": "左侧边缘叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "deep",
+      "side": "Left",
+      "color": "#a1c5bf",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 336,
+      "triCount": 674,
+      "min": [
+        0.1735,
+        0.081,
+        -0.2612
+      ],
+      "span": [
+        0.1989,
+        0.2182,
+        0.4265
+      ],
+      "center": [
+        0.273,
+        0.1901,
+        -0.0479
+      ],
+      "explodeVec": [
+        0.14,
+        0.044,
+        -0.015
+      ],
+      "posOffset": 4541612,
+      "posLength": 2016,
+      "idxOffset": 4543628,
+      "idxLength": 4044,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_deep_Limbic_lobeg_Right",
+      "label": "右侧边缘叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "deep",
+      "side": "Right",
+      "color": "#a1c5bf",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 336,
+      "triCount": 674,
+      "min": [
+        -0.3724,
+        0.081,
+        -0.2612
+      ],
+      "span": [
+        0.1989,
+        0.2182,
+        0.4265
+      ],
+      "center": [
+        -0.273,
+        0.1901,
+        -0.0479
+      ],
+      "explodeVec": [
+        -0.14,
+        0.044,
+        -0.015
+      ],
+      "posOffset": 4547672,
+      "posLength": 2016,
+      "idxOffset": 4549688,
+      "idxLength": 4044,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Interlobar_sulcig_Right",
+      "label": "右侧脑沟回",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Right",
+      "color": "#a98d82",
+      "layerOrder": 5,
+      "partCount": 9,
+      "vertCount": 3292,
+      "triCount": 6957,
+      "min": [
+        -0.6109,
+        -0.0142,
+        -0.79
+      ],
+      "span": [
+        0.6109,
+        0.9951,
+        1.2382
+      ],
+      "center": [
+        -0.3055,
+        0.4833,
+        -0.1709
+      ],
+      "explodeVec": [
+        -0.106,
+        0.062,
+        -0.03
+      ],
+      "posOffset": 4553732,
+      "posLength": 19752,
+      "idxOffset": 4573484,
+      "idxLength": 41742,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Interlobar_sulcig_Left",
+      "label": "左侧脑沟回",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Left",
+      "color": "#a98d82",
+      "layerOrder": 5,
+      "partCount": 9,
+      "vertCount": 3292,
+      "triCount": 6957,
+      "min": [
+        0.0001,
+        -0.0142,
+        -0.79
+      ],
+      "span": [
+        0.6109,
+        0.9951,
+        1.2382
+      ],
+      "center": [
+        0.3055,
+        0.4833,
+        -0.1709
+      ],
+      "explodeVec": [
+        0.106,
+        0.062,
+        -0.03
+      ],
+      "posOffset": 4615228,
+      "posLength": 19752,
+      "idxOffset": 4634980,
+      "idxLength": 41742,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Parietal_lobeg_Right",
+      "label": "右侧大脑顶叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Right",
+      "color": "#b5bac9",
+      "layerOrder": 5,
+      "partCount": 7,
+      "vertCount": 4363,
+      "triCount": 8702,
+      "min": [
+        -0.701,
+        0.3065,
+        -0.9102
+      ],
+      "span": [
+        0.7009,
+        0.7471,
+        1.0092
+      ],
+      "center": [
+        -0.3505,
+        0.6801,
+        -0.4056
+      ],
+      "explodeVec": [
+        -0.094,
+        0.06,
+        -0.049
+      ],
+      "posOffset": 4676724,
+      "posLength": 26178,
+      "idxOffset": 4702904,
+      "idxLength": 52212,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Parietal_lobeg_Left",
+      "label": "左侧大脑顶叶",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Left",
+      "color": "#b5bac9",
+      "layerOrder": 5,
+      "partCount": 7,
+      "vertCount": 4363,
+      "triCount": 8702,
+      "min": [
+        0.0001,
+        0.3065,
+        -0.9102
+      ],
+      "span": [
+        0.7009,
+        0.7471,
+        1.0092
+      ],
+      "center": [
+        0.3505,
+        0.6801,
+        -0.4056
+      ],
+      "explodeVec": [
+        0.094,
+        0.06,
+        -0.049
+      ],
+      "posOffset": 4755116,
+      "posLength": 26178,
+      "idxOffset": 4781296,
+      "idxLength": 52212,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Insulag_Right",
+      "label": "右侧脑岛",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Right",
+      "color": "#a9b5b1",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 371,
+      "triCount": 740,
+      "min": [
+        -0.701,
+        0.3328,
+        -0.1859
+      ],
+      "span": [
+        0.2889,
+        0.227,
+        0.3873
+      ],
+      "center": [
+        -0.5565,
+        0.4463,
+        0.0077
+      ],
+      "explodeVec": [
+        -0.136,
+        0.048,
+        0.001
+      ],
+      "posOffset": 4833508,
+      "posLength": 2226,
+      "idxOffset": 4835736,
+      "idxLength": 4440,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cortex_Insulag_Left",
+      "label": "左侧脑岛",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cortex",
+      "side": "Left",
+      "color": "#a9b5b1",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 371,
+      "triCount": 740,
+      "min": [
+        0.412,
+        0.3328,
+        -0.1859
+      ],
+      "span": [
+        0.2889,
+        0.227,
+        0.3873
+      ],
+      "center": [
+        0.5565,
+        0.4463,
+        0.0077
+      ],
+      "explodeVec": [
+        0.136,
+        0.048,
+        0.001
+      ],
+      "posOffset": 4840176,
+      "posLength": 2226,
+      "idxOffset": 4842404,
+      "idxLength": 4440,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_csf_Deep_Right",
+      "label": "右侧颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "csf",
+      "side": "Right",
+      "color": "#60b8d2",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 1451,
+      "triCount": 2898,
+      "min": [
+        -0.3869,
+        0.0932,
+        -0.6784
+      ],
+      "span": [
+        0.3845,
+        0.4853,
+        1.0902
+      ],
+      "center": [
+        -0.1946,
+        0.3359,
+        -0.1333
+      ],
+      "explodeVec": [
+        -0.102,
+        0.063,
+        -0.034
+      ],
+      "posOffset": 4846844,
+      "posLength": 8706,
+      "idxOffset": 4855552,
+      "idxLength": 17388,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_csf_Deep_Midline",
+      "label": "中线颅内深部脑核",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "csf",
+      "side": "Midline",
+      "color": "#60b8d2",
+      "layerOrder": 5,
+      "partCount": 1,
+      "vertCount": 2157,
+      "triCount": 4313,
+      "min": [
+        -0.0389,
+        0.1639,
+        -0.2068
+      ],
+      "span": [
+        0.0779,
+        0.2309,
+        0.4006
+      ],
+      "center": [
+        0,
+        0.2794,
+        -0.0065
+      ],
+      "explodeVec": [
+        0,
+        0.077,
+        -0.002
+      ],
+      "posOffset": 4872940,
+      "posLength": 12942,
+      "idxOffset": 4885884,
+      "idxLength": 25878,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cerebellum_Cerebellumg_Left",
+      "label": "左侧小脑",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cerebellum",
+      "side": "Left",
+      "color": "#bb9288",
+      "layerOrder": 5,
+      "partCount": 11,
+      "vertCount": 8378,
+      "triCount": 17323,
+      "min": [
+        -0.0169,
+        -0.3451,
+        -0.7972
+      ],
+      "span": [
+        0.5221,
+        0.5326,
+        0.7267
+      ],
+      "center": [
+        0.2441,
+        -0.0788,
+        -0.4339
+      ],
+      "explodeVec": [
+        0.103,
+        -0.012,
+        -0.09
+      ],
+      "posOffset": 4911764,
+      "posLength": 50268,
+      "idxOffset": 4962032,
+      "idxLength": 103938,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cerebellum_Cerebellumg_Right",
+      "label": "右侧小脑",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cerebellum",
+      "side": "Right",
+      "color": "#bb9288",
+      "layerOrder": 5,
+      "partCount": 11,
+      "vertCount": 8378,
+      "triCount": 17323,
+      "min": [
+        -0.5051,
+        -0.3451,
+        -0.7972
+      ],
+      "span": [
+        0.5221,
+        0.5326,
+        0.7267
+      ],
+      "center": [
+        -0.2441,
+        -0.0788,
+        -0.4339
+      ],
+      "explodeVec": [
+        -0.103,
+        -0.012,
+        -0.09
+      ],
+      "posOffset": 5065972,
+      "posLength": 50268,
+      "idxOffset": 5116240,
+      "idxLength": 103938,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_cerebellum_Cerebellumg_Midline",
+      "label": "中线小脑",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "cerebellum",
+      "side": "Midline",
+      "color": "#bb9288",
+      "layerOrder": 5,
+      "partCount": 9,
+      "vertCount": 2084,
+      "triCount": 4267,
+      "min": [
+        -0.0775,
+        -0.2644,
+        -0.6529
+      ],
+      "span": [
+        0.155,
+        0.4629,
+        0.4869
+      ],
+      "center": [
+        0,
+        -0.033,
+        -0.4095
+      ],
+      "explodeVec": [
+        0,
+        -0.006,
+        -0.105
+      ],
+      "posOffset": 5220180,
+      "posLength": 12504,
+      "idxOffset": 5232684,
+      "idxLength": 25602,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_stem_Brainstemg_Right",
+      "label": "右侧脑干",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "stem",
+      "side": "Right",
+      "color": "#d4b68d",
+      "layerOrder": 5,
+      "partCount": 24,
+      "vertCount": 3739,
+      "triCount": 7880,
+      "min": [
+        -0.2127,
+        -0.5647,
+        -0.344
+      ],
+      "span": [
+        0.2123,
+        0.81,
+        0.4772
+      ],
+      "center": [
+        -0.1065,
+        -0.1597,
+        -0.1054
+      ],
+      "explodeVec": [
+        -0.103,
+        -0.056,
+        -0.051
+      ],
+      "posOffset": 5258288,
+      "posLength": 22434,
+      "idxOffset": 5280724,
+      "idxLength": 47280,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_stem_Brainstemg_Left",
+      "label": "左侧脑干",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "stem",
+      "side": "Left",
+      "color": "#d4b68d",
+      "layerOrder": 5,
+      "partCount": 24,
+      "vertCount": 3739,
+      "triCount": 7880,
+      "min": [
+        0.0003,
+        -0.5647,
+        -0.344
+      ],
+      "span": [
+        0.2123,
+        0.81,
+        0.4772
+      ],
+      "center": [
+        0.1065,
+        -0.1597,
+        -0.1054
+      ],
+      "explodeVec": [
+        0.103,
+        -0.056,
+        -0.051
+      ],
+      "posOffset": 5328004,
+      "posLength": 22434,
+      "idxOffset": 5350440,
+      "idxLength": 47280,
+      "indexBytes": 2
+    },
+    {
+      "id": "brain_csf_Brainstemg_Midline",
+      "label": "中线脑干",
+      "system": "brain",
+      "systemLabel": "大脑与脑干",
+      "tissue": "csf",
+      "side": "Midline",
+      "color": "#60b8d2",
+      "layerOrder": 5,
+      "partCount": 2,
+      "vertCount": 3150,
+      "triCount": 6258,
+      "min": [
+        -0.141,
+        -0.3002,
+        -0.3436
+      ],
+      "span": [
+        0.2821,
+        0.5529,
+        0.2764
+      ],
+      "center": [
+        0,
+        -0.0238,
+        -0.2054
+      ],
+      "explodeVec": [
+        0,
+        -0.009,
+        -0.104
+      ],
+      "posOffset": 5397720,
+      "posLength": 18900,
+      "idxOffset": 5416620,
+      "idxLength": 37548,
+      "indexBytes": 2
+    },
+    {
+      "id": "nerve_Right",
+      "label": "右侧三叉神经与颅神经",
+      "system": "nerve",
+      "systemLabel": "脑神经与三叉神经",
+      "tissue": "nerve",
+      "side": "Right",
+      "color": "#e2bd64",
+      "layerOrder": 4,
+      "partCount": 26,
+      "vertCount": 5277,
+      "triCount": 9004,
+      "min": [
+        -0.7833,
+        -1.1705,
+        -0.3829
+      ],
+      "span": [
+        0.7967,
+        1.8971,
+        1.3136
+      ],
+      "center": [
+        -0.3849,
+        -0.222,
+        0.2739
+      ],
+      "explodeVec": [
+        -0.301,
+        -0.075,
+        0.126
+      ],
+      "posOffset": 5454168,
+      "posLength": 31662,
+      "idxOffset": 5485832,
+      "idxLength": 54024,
+      "indexBytes": 2
+    },
+    {
+      "id": "nerve_Left",
+      "label": "左侧三叉神经与颅神经",
+      "system": "nerve",
+      "systemLabel": "脑神经与三叉神经",
+      "tissue": "nerve",
+      "side": "Left",
+      "color": "#e2bd64",
+      "layerOrder": 4,
+      "partCount": 27,
+      "vertCount": 5325,
+      "triCount": 9092,
+      "min": [
+        -0.0134,
+        -1.1705,
+        -0.3829
+      ],
+      "span": [
+        0.7967,
+        1.8971,
+        1.3136
+      ],
+      "center": [
+        0.3849,
+        -0.222,
+        0.2739
+      ],
+      "explodeVec": [
+        0.301,
+        -0.075,
+        0.126
+      ],
+      "posOffset": 5539856,
+      "posLength": 31950,
+      "idxOffset": 5571808,
+      "idxLength": 54552,
+      "indexBytes": 2
+    },
+    {
+      "id": "nerve_Midline",
+      "label": "中线三叉神经与颅神经",
+      "system": "nerve",
+      "systemLabel": "脑神经与三叉神经",
+      "tissue": "nerve",
+      "side": "Midline",
+      "color": "#e2bd64",
+      "layerOrder": 4,
+      "partCount": 1,
+      "vertCount": 84,
+      "triCount": 180,
+      "min": [
+        -0.4163,
+        -0.1625,
+        -0.0405
+      ],
+      "span": [
+        0.2226,
+        0.0465,
+        0.0867
+      ],
+      "center": [
+        -0.305,
+        -0.1393,
+        0.0028
+      ],
+      "explodeVec": [
+        -0.233,
+        -0.073,
+        0.002
+      ],
+      "posOffset": 5626360,
+      "posLength": 504,
+      "idxOffset": 5626864,
+      "idxLength": 1080,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_eye_Left",
+      "label": "左侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "eye",
+      "side": "Left",
+      "color": "#c48d7e",
+      "layerOrder": 3,
+      "partCount": 7,
+      "vertCount": 1481,
+      "triCount": 3620,
+      "min": [
+        0.0764,
+        -0.4011,
+        0.5781
+      ],
+      "span": [
+        0.4405,
+        0.5859,
+        0.2079
+      ],
+      "center": [
+        0.2966,
+        -0.1081,
+        0.682
+      ],
+      "explodeVec": [
+        0.366,
+        -0.044,
+        0.374
+      ],
+      "posOffset": 5627944,
+      "posLength": 8886,
+      "idxOffset": 5636832,
+      "idxLength": 21720,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_eye_Right",
+      "label": "右侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "eye",
+      "side": "Right",
+      "color": "#c48d7e",
+      "layerOrder": 3,
+      "partCount": 8,
+      "vertCount": 1744,
+      "triCount": 4488,
+      "min": [
+        -0.5168,
+        -0.4011,
+        0.5626
+      ],
+      "span": [
+        0.4405,
+        0.5859,
+        0.2234
+      ],
+      "center": [
+        -0.2966,
+        -0.1081,
+        0.6743
+      ],
+      "explodeVec": [
+        -0.368,
+        -0.044,
+        0.374
+      ],
+      "posOffset": 5658552,
+      "posLength": 10464,
+      "idxOffset": 5669016,
+      "idxLength": 26928,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_glass_Right",
+      "label": "右侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "glass",
+      "side": "Right",
+      "color": "#c4dfe6",
+      "layerOrder": 3,
+      "partCount": 6,
+      "vertCount": 14151,
+      "triCount": 28282,
+      "min": [
+        -0.4371,
+        -0.1547,
+        0.5623
+      ],
+      "span": [
+        0.2455,
+        0.2455,
+        0.2688
+      ],
+      "center": [
+        -0.3143,
+        -0.032,
+        0.6967
+      ],
+      "explodeVec": [
+        -0.373,
+        -0.013,
+        0.376
+      ],
+      "posOffset": 5695944,
+      "posLength": 84906,
+      "idxOffset": 5780852,
+      "idxLength": 169692,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_iris_Right",
+      "label": "右侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "iris",
+      "side": "Right",
+      "color": "#486b64",
+      "layerOrder": 3,
+      "partCount": 1,
+      "vertCount": 1624,
+      "triCount": 3248,
+      "min": [
+        -0.3868,
+        -0.0933,
+        0.7645
+      ],
+      "span": [
+        0.1323,
+        0.1324,
+        0.0332
+      ],
+      "center": [
+        -0.3207,
+        -0.0271,
+        0.7811
+      ],
+      "explodeVec": [
+        -0.36,
+        -0.01,
+        0.381
+      ],
+      "posOffset": 5950544,
+      "posLength": 9744,
+      "idxOffset": 5960288,
+      "idxLength": 19488,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_glass_Left",
+      "label": "左侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "glass",
+      "side": "Left",
+      "color": "#c4dfe6",
+      "layerOrder": 3,
+      "partCount": 6,
+      "vertCount": 14151,
+      "triCount": 28282,
+      "min": [
+        0.1916,
+        -0.1547,
+        0.5623
+      ],
+      "span": [
+        0.2455,
+        0.2455,
+        0.2688
+      ],
+      "center": [
+        0.3143,
+        -0.032,
+        0.6967
+      ],
+      "explodeVec": [
+        0.373,
+        -0.013,
+        0.376
+      ],
+      "posOffset": 5979776,
+      "posLength": 84906,
+      "idxOffset": 6064684,
+      "idxLength": 169692,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_sclera_Left",
+      "label": "左侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "sclera",
+      "side": "Left",
+      "color": "#e5e2d8",
+      "layerOrder": 3,
+      "partCount": 1,
+      "vertCount": 2305,
+      "triCount": 4540,
+      "min": [
+        0.1793,
+        -0.167,
+        0.5499
+      ],
+      "span": [
+        0.2701,
+        0.2701,
+        0.2569
+      ],
+      "center": [
+        0.3143,
+        -0.032,
+        0.6784
+      ],
+      "explodeVec": [
+        0.377,
+        -0.013,
+        0.374
+      ],
+      "posOffset": 6234376,
+      "posLength": 13830,
+      "idxOffset": 6248208,
+      "idxLength": 27240,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_sclera_Right",
+      "label": "右侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "sclera",
+      "side": "Right",
+      "color": "#e5e2d8",
+      "layerOrder": 3,
+      "partCount": 1,
+      "vertCount": 2305,
+      "triCount": 4540,
+      "min": [
+        -0.4494,
+        -0.167,
+        0.5499
+      ],
+      "span": [
+        0.2701,
+        0.2701,
+        0.2569
+      ],
+      "center": [
+        -0.3143,
+        -0.032,
+        0.6784
+      ],
+      "explodeVec": [
+        -0.377,
+        -0.013,
+        0.374
+      ],
+      "posOffset": 6275448,
+      "posLength": 13830,
+      "idxOffset": 6289280,
+      "idxLength": 27240,
+      "indexBytes": 2
+    },
+    {
+      "id": "eye_iris_Left",
+      "label": "左侧眼球与视路",
+      "system": "eye",
+      "systemLabel": "眼球与视路",
+      "tissue": "iris",
+      "side": "Left",
+      "color": "#486b64",
+      "layerOrder": 3,
+      "partCount": 1,
+      "vertCount": 1624,
+      "triCount": 3248,
+      "min": [
+        0.2545,
+        -0.0933,
+        0.7645
+      ],
+      "span": [
+        0.1323,
+        0.1324,
+        0.0332
+      ],
+      "center": [
+        0.3207,
+        -0.0271,
+        0.7811
+      ],
+      "explodeVec": [
+        0.36,
+        -0.01,
+        0.381
+      ],
+      "posOffset": 6316520,
+      "posLength": 9744,
+      "idxOffset": 6326264,
+      "idxLength": 19488,
+      "indexBytes": 2
+    },
+    {
+      "id": "vessel_artery_Left",
+      "label": "左侧颅面动脉网",
+      "system": "vessel",
+      "systemLabel": "动静脉血管",
+      "tissue": "artery",
+      "side": "Left",
+      "color": "#d95748",
+      "layerOrder": 4,
+      "partCount": 74,
+      "vertCount": 13577,
+      "triCount": 28019,
+      "min": [
+        -0.0103,
+        -1.1711,
+        -1.0338
+      ],
+      "span": [
+        0.7742,
+        2.2688,
+        1.9704
+      ],
+      "center": [
+        0.3768,
+        -0.0367,
+        -0.0486
+      ],
+      "explodeVec": [
+        0.365,
+        -0.017,
+        -0.031
+      ],
+      "posOffset": 6345752,
+      "posLength": 81462,
+      "idxOffset": 6427216,
+      "idxLength": 168114,
+      "indexBytes": 2
+    },
+    {
+      "id": "vessel_artery_Right",
+      "label": "右侧颅面动脉网",
+      "system": "vessel",
+      "systemLabel": "动静脉血管",
+      "tissue": "artery",
+      "side": "Right",
+      "color": "#d95748",
+      "layerOrder": 4,
+      "partCount": 74,
+      "vertCount": 13577,
+      "triCount": 28019,
+      "min": [
+        -0.7639,
+        -1.1711,
+        -1.0338
+      ],
+      "span": [
+        0.7742,
+        2.2688,
+        1.9704
+      ],
+      "center": [
+        -0.3768,
+        -0.0367,
+        -0.0486
+      ],
+      "explodeVec": [
+        -0.365,
+        -0.017,
+        -0.031
+      ],
+      "posOffset": 6595332,
+      "posLength": 81462,
+      "idxOffset": 6676796,
+      "idxLength": 168114,
+      "indexBytes": 2
+    },
+    {
+      "id": "vessel_artery_Midline",
+      "label": "中线颅面动脉网",
+      "system": "vessel",
+      "systemLabel": "动静脉血管",
+      "tissue": "artery",
+      "side": "Midline",
+      "color": "#d95748",
+      "layerOrder": 4,
+      "partCount": 2,
+      "vertCount": 87,
+      "triCount": 168,
+      "min": [
+        -0.0303,
+        -0.1581,
+        -0.0064
+      ],
+      "span": [
+        0.0666,
+        0.3297,
+        0.2763
+      ],
+      "center": [
+        0.003,
+        0.0068,
+        0.1318
+      ],
+      "explodeVec": [
+        0.006,
+        0.009,
+        0.24
+      ],
+      "posOffset": 6844912,
+      "posLength": 522,
+      "idxOffset": 6845436,
+      "idxLength": 1008,
+      "indexBytes": 2
+    },
+    {
+      "id": "vessel_vein_Left",
+      "label": "左侧颅面静脉网",
+      "system": "vessel",
+      "systemLabel": "动静脉血管",
+      "tissue": "vein",
+      "side": "Left",
+      "color": "#4f82bd",
+      "layerOrder": 4,
+      "partCount": 25,
+      "vertCount": 4811,
+      "triCount": 10666,
+      "min": [
+        -0.0018,
+        -1.1711,
+        -1.036
+      ],
+      "span": [
+        0.8137,
+        1.9716,
+        1.971
+      ],
+      "center": [
+        0.4051,
+        -0.1853,
+        -0.0505
+      ],
+      "explodeVec": [
+        0.343,
+        -0.073,
+        -0.027
+      ],
+      "posOffset": 6846444,
+      "posLength": 28866,
+      "idxOffset": 6875312,
+      "idxLength": 63996,
+      "indexBytes": 2
+    },
+    {
+      "id": "vessel_vein_Right",
+      "label": "右侧颅面静脉网",
+      "system": "vessel",
+      "systemLabel": "动静脉血管",
+      "tissue": "vein",
+      "side": "Right",
+      "color": "#4f82bd",
+      "layerOrder": 4,
+      "partCount": 25,
+      "vertCount": 4811,
+      "triCount": 10666,
+      "min": [
+        -0.8119,
+        -1.1711,
+        -1.036
+      ],
+      "span": [
+        0.8137,
+        1.9716,
+        1.971
+      ],
+      "center": [
+        -0.4051,
+        -0.1853,
+        -0.0505
+      ],
+      "explodeVec": [
+        -0.343,
+        -0.073,
+        -0.027
+      ],
+      "posOffset": 6939308,
+      "posLength": 28866,
+      "idxOffset": 6968176,
+      "idxLength": 63996,
+      "indexBytes": 2
+    },
+    {
+      "id": "vessel_vein_Midline",
+      "label": "中线颅面静脉网",
+      "system": "vessel",
+      "systemLabel": "动静脉血管",
+      "tissue": "vein",
+      "side": "Midline",
+      "color": "#4f82bd",
+      "layerOrder": 4,
+      "partCount": 7,
+      "vertCount": 2105,
+      "triCount": 4408,
+      "min": [
+        -0.0946,
+        -0.3228,
+        -0.9824
+      ],
+      "span": [
+        0.1892,
+        1.4306,
+        1.8231
+      ],
+      "center": [
+        0,
+        0.3925,
+        -0.0708
+      ],
+      "explodeVec": [
+        0,
+        0.173,
+        -0.043
+      ],
+      "posOffset": 7032172,
+      "posLength": 12630,
+      "idxOffset": 7044804,
+      "idxLength": 26448,
+      "indexBytes": 2
+    }
+  ]
+}
